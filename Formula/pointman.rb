@@ -3,19 +3,19 @@
 class Pointman < Formula
   desc "Board where you and your agents work, on your own machine"
   homepage "https://github.com/pointman-ai/pointman"
-  version "0.6.6"
+  version "0.6.8"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/pointman-ai/pointman-releases/releases/download/pointman-0.6.6/pointman-0.6.6-macos-arm64.tar.gz"
-      sha256 "02f8ffd0c534fee555b3303c2c7bfdee8eefb5f85fcc1eefbaf9de59c2bf2d68"
+      url "https://github.com/pointman-ai/pointman-releases/releases/download/pointman-0.6.8/pointman-0.6.8-macos-arm64.tar.gz"
+      sha256 "ab402a8487f816732cd24c2273e74f762d4291199f9c1aec863687e4e49b17c2"
     end
   end
   on_linux do
     on_intel do
-      url "https://github.com/pointman-ai/pointman-releases/releases/download/pointman-0.6.6/pointman-0.6.6-linux-x86_64.tar.gz"
-      sha256 "2e2b78765058fdc201184db176abf909067498354ecd5a923f3f19e97e96a625"
+      url "https://github.com/pointman-ai/pointman-releases/releases/download/pointman-0.6.8/pointman-0.6.8-linux-x86_64.tar.gz"
+      sha256 "a453be4dbca2a1169eb23083a3db29d5e1380eddffe1bae853c81122527b3d98"
     end
   end
 
